@@ -1,0 +1,8 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fripe">
+  <!-- Brand tile: ink-deep authority background (matches --ink-deep) -->
+  <rect width="64" height="64" rx="14" fill="#14171A"/>
+  <!-- Lowercase "f" letter-mark: stem + hook in paper white (matches --paper) -->
+  <path d="M26 50V31C26 22 31 16 40 16C43 16 45 17 46.5 18L43 26C42 25.4 41 25 40 25C37 25 36 27 36 31V50H26Z" fill="#FBFBF7"/>
+  <!-- Crossbar in brand green — echoes the green "pe" in the fri·pe wordmark (matches --leaf) -->
+  <rect x="18" y="29" width="26" height="8" rx="2" fill="#6FBE2C"/>
+</svg>
