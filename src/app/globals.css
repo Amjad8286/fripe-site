@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Palette — grounded in the textile-recycling subject, not the generic lime-on-white default */
+  --paper: #fbfbf7; /* warm off-white, barely warm (avoids cream cliché) */
+  --ink: #1c2024; /* near-black, authority + body text */
+  --ink-deep: #14171a; /* fact bands */
+  --slate: #565c64; /* secondary text */
+  --leaf: #6fbe2c; /* brand green — large UI, signature accents */
+  --fern: #2f6b1e; /* deep green — accent text that needs AA contrast on white */
+  --line: #e7e8e1; /* hairline borders */
+}
+
+* {
+  border-color: var(--line);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--leaf);
+  color: var(--ink-deep);
+}
+
+/* Focus visibility — accessibility floor */
+:focus-visible {
+  outline: 2px solid var(--fern);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* Scroll-reveal: progressively enhanced; if JS/anim disabled, content is visible */
+.reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition:
+    opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.reveal.is-in {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  * {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
